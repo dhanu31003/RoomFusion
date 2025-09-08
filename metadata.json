@@ -1,0 +1,5 @@
+{
+  "name": "RoomFusion",
+  "description": "An AI-powered interior design assistant. Upload a photo of your room, describe an object you want to add, and let Gemini's magic create a new, fused image for you.",
+  "requestFramePermissions": []
+}
